@@ -1,0 +1,4 @@
+# Ignore the environment file that contains secrets
+.env
+# It's also a good idea to ignore node modules
+node_modules
